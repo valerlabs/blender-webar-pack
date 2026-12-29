@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "webar_pack"
+version = "1.0.0"
+name = "WebAR Pack for Shopify & Quick Look"
+tagline = "Auto-budget <1.8MB Draco GLB, USDZ & studio renders for Shopify"
+maintainer = "Valer Labs <work@valerlabs.com>"
+type = "add-on"
+
+website = "https://github.com/valerlabs/blender-webar-pack"
+tags = ["Import-Export", "Pipeline", "Render"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Export GLB, USDZ, QA JSON and studio renders to chosen folder"
